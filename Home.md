@@ -2,9 +2,9 @@
 ## INAMAPTC. Visor de Terrenos cinegéticos y no cinegéticos de Aragón.
 
 ***
-###Aplicación para dispositivos móviles en tecnología híbrida (HTML5, JAVASCRIPT), generada por phoneGap build. 
+###Aplicación para dispositivos móviles en tecnología híbrida (HTML5, JAVASCRIPT), generada por phoneGap build, apache cordova. 
 
-* Principales tecnologias empleadas: leaflet, jquery,jquery mobile
+* Principales tecnologias empleadas: leaflet, jquery,jquery mobile, Apache Cordova.
 * Plugins: argis plugin para leaflet, turf.js, leaflet-measure
 * Capas de INAGA contenidas en argis server coprporativo.
 
