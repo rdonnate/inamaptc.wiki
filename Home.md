@@ -6,7 +6,7 @@
 
 * Principales tecnologias empleadas: leaflet, jquery,jquery mobile, Apache Cordova.
 * Plugins: argis plugin para leaflet, turf.js, leaflet-measure
-* Capas de INAGA contenidas en argis server coprporativo.
+* Capas de INAGA contenidas en argis server coprporativo (COTOS) , resto IGN y Catastro.
 
 0. Utilidades principales.
 1. Localizar 1 coto  en el mapa por matricula.
